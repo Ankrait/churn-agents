@@ -1,0 +1,66 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# ── Секреты и окружение ──────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.claude/settings.local.json
+
+# ── Тесты и покрытие ─────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+/artifacts/
+
+# ── Кэши инструментов ────────────────────────────────────────────────────────
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+
+# ── Логи и временные файлы ───────────────────────────────────────────────────
+logs/*
+!logs/.gitkeep
+*.log
+.tmp_steps/
+.playwright-mcp/
+tmp/
+.tmp/
+
+# ── Celery beat ──────────────────────────────────────────────────────────────
+celerybeat-schedule*
+celerybeat.pid
+
+# ── База данных и пользовательские данные ────────────────────────────────────
+data/mfl.db
+data/mfl.db-*
+data/uploads/*
+!data/uploads/.gitkeep
+
+# ── Генерируемые ML-артефакты ────────────────────────────────────────────────
+# Отчётные материалы data/artifacts/report/ (summary.md, f1_curve.png)
+# намеренно не игнорируются: на них ссылается REPORT.md.
+data/artifacts/predictions/*
+!data/artifacts/predictions/.gitkeep
+data/artifacts/models/*
+!data/artifacts/models/.gitkeep
+data/artifacts/prepared/*
+data/artifacts/eval/*
+!data/artifacts/eval/.gitkeep
+*.joblib
+*.pkl
+
+# ── IDE и ОС ─────────────────────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
